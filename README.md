@@ -34,3 +34,7 @@ A classic Wordle-inspired word guessing game built with React + Vite.
 npm install
 npm run dev
 ```
+
+## Live Demo
+
+https://wordle-react-gilt.vercel.app
